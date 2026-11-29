@@ -101,6 +101,19 @@ const config = {
         ],
       },
     ],
+    // CaelLab Space 文档实例
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'space',
+        path: 'space',
+        routeBasePath: 'space',
+        sidebarPath: require.resolve('./space/sidebars.js'),
+        remarkPlugins: [
+          require('./src/remark/fix-external-links.js'),
+        ],
+      },
+    ],
     // Legacy path redirects
     [
       '@docusaurus/plugin-client-redirects',
@@ -111,6 +124,7 @@ const config = {
           { from: '/www', to: '/www/privacy' },
           { from: '/forum', to: '/forum/privacy' },
           { from: '/id', to: '/id/privacy' },
+          { from: '/space', to: '/space/content-policy' },
         ],
       },
     ],
@@ -161,6 +175,13 @@ const config = {
             docsPluginId: 'id',
             position: 'left',
             label: 'CaelLabID',
+          },
+          {
+            type: 'docSidebar',
+            sidebarId: 'spaceSidebar',
+            docsPluginId: 'space',
+            position: 'left',
+            label: 'Space',
           },
           {
             type: 'docSidebar',

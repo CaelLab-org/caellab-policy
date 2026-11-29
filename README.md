@@ -28,6 +28,7 @@ public-policy/   通用政策中心（首页入口）
 www/             官网：隐私政策、第三方信息共享
 forum/           论坛：隐私政策、服务协议、社区守则
 id/              CaelLabID：隐私政策、服务协议、开发者守则
+space/           CaelLab Space：内容方针
 trust/           信任：公益状态、诚信承诺
 ```
 
