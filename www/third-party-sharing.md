@@ -5,7 +5,7 @@ sidebar_label: 第三方信息共享清单
 sidebar_position: 2
 ---
 
-本清单列出官网接入的第三方服务及对应的信息共享情况。信息处理的基本原则见[隐私政策](/www/privacy)。
+本清单列出官网接入的第三方服务及对应的信息共享情况。信息处理的基本原则见[隐私权政策](/public-policy/privacy-rights)。
 
 ---
 

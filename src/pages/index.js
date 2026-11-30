@@ -24,7 +24,6 @@ const platforms = [
     title: '官网',
     domain: 'www.caellab.com',
     links: [
-      {label: '隐私政策', to: '/www/privacy'},
       {label: '第三方信息共享', to: '/www/third-party-sharing'},
     ],
   },
@@ -32,7 +31,6 @@ const platforms = [
     title: 'XMUER',
     domain: 'forum.xmuer.online / coding.xmuer.online',
     links: [
-      {label: '隐私政策', to: '/forum/privacy'},
       {label: '服务协议', to: '/forum/terms'},
       {label: '社区守则', to: '/forum/community-guidelines'},
     ],
@@ -49,9 +47,9 @@ const platforms = [
     title: 'CaelLabID',
     domain: 'id.caellab.com',
     links: [
-      {label: '隐私政策', to: '/id/privacy'},
       {label: '服务协议', to: '/id/terms'},
       {label: '开发者守则', to: '/id/developer-guidelines'},
+      {label: '第三方信息共享', to: '/id/third-party-sharing'},
     ],
   },
 ];
