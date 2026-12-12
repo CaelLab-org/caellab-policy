@@ -138,7 +138,7 @@ const config = {
           { from: '/forum', to: '/forum/terms' },
           { from: '/id', to: '/id/terms' },
           { from: '/space', to: '/space/content-policy' },
-          { from: '/starraft', to: '/starraft/generation-policy' },
+          { from: '/starraft', to: '/starraft/generation-policy/' },
           // 各站隐私政策已并入通用隐私权政策
           { from: '/www/privacy', to: '/public-policy/privacy-rights' },
           { from: '/forum/privacy', to: '/public-policy/privacy-rights' },

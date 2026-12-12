@@ -56,7 +56,7 @@ const platforms = [
     title: 'StarRaft',
     domain: 'starraft.caellab.com',
     links: [
-      {label: '生成方针', to: '/starraft/generation-policy'},
+      {label: '生成方针', to: '/starraft/generation-policy/'},
     ],
   },
 ];
