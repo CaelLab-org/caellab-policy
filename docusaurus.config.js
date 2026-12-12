@@ -114,6 +114,19 @@ const config = {
         ],
       },
     ],
+    // StarRaft 文档实例
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'starraft',
+        path: 'starraft',
+        routeBasePath: 'starraft',
+        sidebarPath: require.resolve('./starraft/sidebars.js'),
+        remarkPlugins: [
+          require('./src/remark/fix-external-links.js'),
+        ],
+      },
+    ],
     // Legacy path redirects
     [
       '@docusaurus/plugin-client-redirects',
@@ -125,6 +138,7 @@ const config = {
           { from: '/forum', to: '/forum/terms' },
           { from: '/id', to: '/id/terms' },
           { from: '/space', to: '/space/content-policy' },
+          { from: '/starraft', to: '/starraft/generation-policy' },
           // 各站隐私政策已并入通用隐私权政策
           { from: '/www/privacy', to: '/public-policy/privacy-rights' },
           { from: '/forum/privacy', to: '/public-policy/privacy-rights' },
@@ -186,6 +200,13 @@ const config = {
             docsPluginId: 'space',
             position: 'left',
             label: 'Space',
+          },
+          {
+            type: 'docSidebar',
+            sidebarId: 'starraftSidebar',
+            docsPluginId: 'starraft',
+            position: 'left',
+            label: 'StarRaft',
           },
           {
             type: 'docSidebar',

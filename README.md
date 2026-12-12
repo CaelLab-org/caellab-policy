@@ -29,6 +29,7 @@ www/             官网：第三方信息共享
 forum/           XMUER：服务协议、社区守则
 id/              CaelLabID：服务协议、开发者守则、第三方信息共享
 space/           CaelLab Space：内容方针
+starraft/        StarRaft：生成方针
 trust/           信任：公益状态、诚信承诺
 ```
 

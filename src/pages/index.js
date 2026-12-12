@@ -52,6 +52,13 @@ const platforms = [
       {label: '第三方信息共享', to: '/id/third-party-sharing'},
     ],
   },
+  {
+    title: 'StarRaft',
+    domain: 'starraft.caellab.com',
+    links: [
+      {label: '生成方针', to: '/starraft/generation-policy'},
+    ],
+  },
 ];
 
 function CommonCard({title, desc, to, items}) {
